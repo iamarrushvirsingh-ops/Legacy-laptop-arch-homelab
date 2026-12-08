@@ -1,4 +1,4 @@
-# legacy-laptop-arch-homelab
+# Legacy-Laptop-Arch-HomeLab
 
 # 🔧 Project Phoenix: Reviving a 2008 Compaq Laptop into an Arch Linux Security Lab
 
