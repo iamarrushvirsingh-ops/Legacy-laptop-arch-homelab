@@ -230,17 +230,16 @@ sha256sum archlinux-*.iso
 ---
 
 ## 📸 Photos
-> _Add images to an `images/` folder and update the paths below._
 
 | Stage | Photo |
 |---|---|
-| Bottom view with covers open | `![bottom](images/bottom-open.jpg)` |
-| RAM sticks and labels | `![ram](images/ram-sticks.jpg)` |
-| Motherboard and cooling | `![board](images/motherboard.jpg)` |
-| Display assembly | `![display](images/display.jpg)` |
-| Top cover (palm rest) | `![topcover](images/top-cover.jpg)` |
-| HP boot option menu | `![boot](images/boot-menu.jpg)` |
-| Hardware discovery output | `![specs](images/lscpu-lspci-free.jpg)` |
+| Bottom view with covers open | ![Bottom view with covers open](images/bottom-open.jpeg) |
+| RAM sticks and labels | ![RAM sticks and labels](images/ram-sticks.jpeg) |
+| Motherboard and cooling | ![Motherboard and cooling](images/motherboard.jpeg) |
+| Display assembly | ![Display assembly](images/display.jpeg) |
+| Top cover (palm rest) | ![Top cover](images/top-cover.jpeg) |
+| HP boot option menu | ![HP boot option menu](images/boot-menu.jpeg) |
+| Hardware discovery output | ![lscpu, lspci and free output](images/lscpu-lspci-free.jpeg) |
 
 ---
 
